@@ -17,5 +17,9 @@
         <constructor-arg value="ABC"/>
         <constructor-arg value="989"/>
     </bean>
+    <bean id="engine" class="com.example.simspring.beans.Engine">
+        <constructor-arg value="New HAMAHA Engine"/>
+        <constructor-arg value="345H"/>
+    </bean>
 
 </beans>
