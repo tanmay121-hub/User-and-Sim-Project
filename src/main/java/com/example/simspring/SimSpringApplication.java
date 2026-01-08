@@ -60,7 +60,7 @@ public class SimSpringApplication {
         Car1 car1 = ctx6.getBean(Car1.class);
         car1.carStart();
 
-        Engine1 engine1 = ctx6.getBean(Engine1.class);
-        engine1.engineStart();
+//        Engine1 engine1 = ctx6.getBean(Engine1.class);
+//        engine1.engineStart();
     }
 }
