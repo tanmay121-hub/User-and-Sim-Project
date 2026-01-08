@@ -1,7 +1,10 @@
 package com.example.simspring;
 
+import com.example.simspring.beans.Car1;
 import com.example.simspring.beans.Engine;
+import com.example.simspring.beans.Engine1;
 import com.example.simspring.beans.Sim;
+import com.example.simspring.config.AnnotationConfig;
 import com.example.simspring.config.appConfig;
 import com.example.simspring.model.Car;
 import com.example.simspring.model.User;
@@ -42,6 +45,7 @@ public class SimSpringApplication {
 
 
 //------------------------------------------------------------------------------------------------------
+        // By using Java Object creation
         System.out.println(" \n\nBy using Java Object creation");
         ApplicationContext ctx5 = new AnnotationConfigApplicationContext(appConfig.class);
         Car car = ctx5.getBean(Car.class);
@@ -49,5 +53,14 @@ public class SimSpringApplication {
         car.setColor("Green");
         car.setName("Farari");
         System.out.println(car);
+
+//---------------------------------------------------------------------------------------------------------
+        System.out.println(" \n\nBy using Annotation");
+        ApplicationContext ctx6 = new AnnotationConfigApplicationContext(AnnotationConfig.class);
+        Car1 car1 = ctx6.getBean(Car1.class);
+        car1.carStart();
+
+        Engine1 engine1 = ctx6.getBean(Engine1.class);
+        engine1.engineStart();
     }
 }
